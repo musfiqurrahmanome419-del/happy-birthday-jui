@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Jannatul Jui ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&family=Dancing+Script:wght@600;700&display=swap');
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+ font-family:Nunito,sans-serif;
+ color:white;
+ min-height:100vh;
+ overflow-x:hidden;
+ text-align:center;
+ background:linear-gradient(135deg,#190d36,#64265f,#c04d83,#32133e);
+ background-size:300% 300%;
+ animation:bg 12s ease infinite;
+}
+
+@keyframes bg{
+ 0%,100%{background-position:0 50%}
+ 50%{background-position:100% 50%}
+}
+
+#particles{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.float{position:absolute;bottom:-50px;animation:up linear forwards}
+@keyframes up{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+
+main{position:relative;z-index:2;width:min(100%,650px);margin:auto;padding:35px 17px 55px}
+
+.glass{
+ background:#ffffff16;
+ border:1px solid #ffffff40;
+ backdrop-filter:blur(15px);
+ -webkit-backdrop-filter:blur(15px);
+ border-radius:27px;
+ padding:25px 17px;
+ margin:20px 0;
+ box-shadow:0 12px 35px #17051e55;
+}
+
+.pill{display:inline-block;background:#ffffff20;border:1px solid #ffffff50;padding:9px 17px;border-radius:30px;font-size:12px;letter-spacing:2px}
+
+h1{font-size:clamp(36px,9vw,60px);color:#ffc2e2;text-shadow:0 0 25px #ff64b5}
+.script{font-family:'Dancing Script',cursive;font-size:clamp(35px,8vw,52px);color:#fff0f8}
+.subtitle{line-height:1.8;color:#ffe5f3;margin:14px 0}
+
+button{
+ font-family:inherit;border:none;cursor:pointer;
+ padding:13px 22px;border-radius:40px;
+ font-size:15px;font-weight:900;
+ transition:transform .3s,box-shadow .3s;
+ touch-action:manipulation;
+}
+button:active{transform:scale(.94)}
+.primary{color:#5b1749;background:linear-gradient(120deg,#ffb4da,#ff69b0);box-shadow:0 5px 22px #ff64b577}
+.secondary{background:#ffffff20;color:white;border:1px solid #ffffff70}
+button:hover{box-shadow:0 0 25px #ff8ac8}
+.hidden{display:none!important}
+
+.cat-area{margin:10px auto 18px;display:flex;justify-content:center}
+.cat{font-size:100px;line-height:1.3;display:inline-block;filter:drop-shadow(0 8px 15px #ff77b5);animation:catbounce 2s infinite ease-in-out}
+@keyframes catbounce{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+.cat-angry{animation:angry .3s infinite alternate}
+@keyframes angry{from{transform:rotate(-8deg)}to{transform:rotate(8deg) scale(1.08)}}
+
+.speech{
+ background:#fff4fa;color:#69224f;border-radius:22px;
+ padding:15px 17px;font-weight:900;font-size:17px;
+ position:relative;line-height:1.6;
+ box-shadow:0 5px 20px #0002;
+ animation:pop .5s;
+}
+.speech:after{content:"";position:absolute;bottom:-10px;left:48%;border-width:11px 10px 0;border-style:solid;border-color:#fff4fa transparent transparent}
+
+@keyframes pop{from{opacity:0;transform:scale(.7) translateY(15px)}to{opacity:1;transform:scale(1) translateY(0)}}
+
+.question-number{color:#ffb8dd;font-size:12px;letter-spacing:2px;margin-bottom:12px}
+.question{font-size:clamp(19px,5vw,24px);font-weight:900;line-height:1.5;margin:8px 0 20px}
+.answers{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;position:relative;min-height:65px;align-items:center}
+#yesBtn{min-width:105px;position:relative;z-index:2}
+#noBtn{min-width:105px;position:relative}
+
+.result{
+ margin-top:20px;background:#ffffff18;padding:17px;
+ border-radius:18px;font-size:16px;font-weight:800;
+ line-height:1.7;color:#fff1f9;
+ animation:resultIn .7s cubic-bezier(.2,1.5,.5,1);
+}
+@keyframes resultIn{
+ 0%{opacity:0;transform:translateY(30px) scale(.7)}
+ 70%{transform:translateY(-5px) scale(1.04)}
+ 100%{opacity:1;transform:translateY(0) scale(1)}
+}
+.next{margin-top:17px;animation:pop .5s}
+
+.progress{height:7px;background:#ffffff30;border-radius:20px;margin:18px 0;overflow:hidden}
+#bar{height:100%;width:0;background:linear-gradient(90deg,#ff7eb9,#ffe0f0);transition:width .6s}
+
+.letter{
+ background:#fff2f8;color:#85335f;padding:25px 20px;
+ border-radius:15px;text-align:left;line-height:2;
+ box-shadow:0 0 35px #ff9dcc66;font-size:15px;
+ animation:letterOpen 1s ease;
+}
+@keyframes letterOpen{from{transform:perspective(600px) rotateX(80deg);opacity:0}to{transform:perspective(600px) rotateX(0);opacity:1}}
+.letter h2{text-align:center;font-family:'Dancing Script',cursive;font-size:35px;margin-bottom:15px;color:#c34583}
+
+.music{position:fixed;right:14px;top:14px;z-index:10;padding:12px 15px;font-size:13px}
+.music.playing{animation:musicGlow 1.2s infinite alternate}
+@keyframes musicGlow{to{box-shadow:0 0 25px #ff80c4}}
+
+.star{position:fixed;color:#fff;pointer-events:none;z-index:1;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.2;transform:scale(.4)}}
+
+footer{font-size:13px;color:#ffd8ec;margin-top:35px}
+
+@media(max-width:380px){
+ main{padding:28px 12px}
+ .glass{padding:20px 13px}
+ .cat{font-size:85px}
+ button{padding:12px 17px;font-size:14px}
+ .speech{font-size:15px}
+}
+</style>
+</head>
+
+<body>
+<div id="particles"></div>
+
+<button class="music secondary" id="musicBtn" onclick="toggleMusic()">🎵 Music OFF</button>
+
+<main>
+
+<!-- WELCOME -->
+
+<section id="welcome">
+ <div class="pill">A LITTLE SURPRISE • 29 DECEMBER ✨</div>
+ <div style="margin:30px 0 10px">💗 🦋 💗</div>
+ <h1>Happy Birthday</h1>
+ <div class="script">Jannatul Jui</div>
+
+ <div class="cat-area"><div class="cat">🐱</div></div>
+
+ <div class="glass">
+  <p class="subtitle">
+   Hey Birthday Girl! 🎀<br>
+   Someone has prepared a little surprise for you.<br>
+   But first... our little cat has something to ask! 😼
+  </p>
+  <button class="primary" onclick="start()">Let's Begin! 💕</button>
+ </div>
+</section>
+
+<!-- CAT QUESTIONS -->
+
+<section id="game" class="hidden">
+ <div class="pill">🐾 JUI'S LITTLE LOVE TEST 🐾</div>
+
+ <div class="cat-area"><div class="cat" id="cat">🐱</div></div>
+ <div class="speech" id="speech">Meowww! Hello Jui! 💗</div>
+
+ <div class="glass">
+  <div class="question-number" id="qNumber"></div>
+  <div class="progress"><div id="bar"></div></div>
+  <div class="question" id="question"></div>
+
+  <div class="answers" id="answers">
+   <button class="primary" id="yesBtn" onclick="answerYes()">YES 💗</button>
+   <button class="secondary" id="noBtn" onclick="answerNo()">NO 🙈</button>
+  </div>
+
+  <div id="result" class="result hidden"></div>
+  <button class="primary next hidden" id="nextBtn" onclick="nextQuestion()">Next Question ➜</button>
+ </div>
+</section>
+
+<!-- OUR DREAM -->
+
+<section id="ourDream" class="hidden">
+
+ <div class="pill">💗 OUR LITTLE WORLD 💗</div>
+
+ <div class="glass">
+  <div style="font-size:55px">👩🏻‍❤️‍👨🏻</div>
+  <h1 class="script">Ome & Jui</h1>
+  <p class="subtitle">Two hearts, one beautiful story. ❤️</p>
+  <div style="font-size:35px;margin:15px">∞ 💕 ∞</div>
+
+  <h2 style="color:#ffc4e1">Our 2nd Birthday Together 🎂</h2>
+  <p class="subtitle">
+   Two birthdays celebrated together,<br>
+   countless memories created,<br>
+   and hopefully a lifetime of beautiful moments still waiting for us. 🥹
+  </p>
+ </div>
+
+ <div class="glass">
+  <div style="font-size:65px">🍼</div>
+  <h2 class="script">A Little Dream... 💕</h2>
+  <p class="subtitle">
+   Someday, maybe our little world will become a little bigger...
+  </p>
+
+  <div style="font-size:45px;margin:20px">👶🏻 🌸 👶🏻</div>
+  <h1 style="font-size:40px">Ayan & Alyaa</h1>
+
+  <p class="subtitle">
+   Our two little dream names. 🥹<br>
+   Ayan & Alyaa — a beautiful little dream from Ome and Jui. ❤️
+  </p>
+  <div style="font-size:30px">🧸 💗 🦋</div>
+ </div>
+
+ <div class="glass">
+  <h2 class="script">A Promise, Maybe? 💍</h2>
+  <p class="subtitle">
+   I don't know exactly what the future holds,
+   but I hope it brings us more reasons to smile,
+   more memories to share, and more dreams to build together.
+   <br><br>
+   From Ome to Jui,<br>
+   with a little dream called <b>Ayan & Alyaa.</b> ❤️
+  </p>
+  <div style="font-size:40px">🔐💗</div>
+ </div>
+
+ <button class="primary" onclick="showLetter()">Read Your Birthday Letter 💌</button>
+</section>
+
+<!-- LOVE LETTER -->
+
+<section id="letterSection" class="hidden">
+ <div class="pill">💌 A LETTER FOR JUI 💌</div>
+ <div class="cat-area"><div class="cat">😽</div></div>
+
+ <h1 class="script">A little letter...</h1>
+
+ <div class="glass">
+  <p class="subtitle">The cat has one final gift for you. Are you ready? 🎀</p>
+  <button class="primary" onclick="openLetter()">Open My Letter 💌</button>
+
+  <div id="letter" class="letter hidden">
+   <h2>Dear Jannatul Jui ❤️</h2>
+
+   Happy Birthday, beautiful! 🥹
+
+   <br><br>
+   I hope this birthday brings a new chapter filled with happiness,
+   peace, success and endless beautiful memories.
+
+   <br><br>
+   May your biggest dreams come true.
+   May you always have the courage to face every challenge,
+   and may life surprise you with more happiness than you ever expected.
+
+   <br><br>
+   Never let the world take away your smile.
+   You deserve genuine love, endless respect,
+   and a life full of beautiful moments.
+
+   <br><br>
+   And one little reminder...
+
+   <br><br>
+   <b>Keep smiling, keep dreaming, and never stop being the wonderful Jui you are. 💗</b>
+
+   <br><br>
+   <b>Ome ❤️ Jui</b>
+
+   <br><br>
+   <div style="text-align:center;font-size:25px">🎂 💗 🌷 🦋</div>
+  </div>
+ </div>
+
+ <div class="glass">
+  <h2 class="script">Happy Birthday Again! 🎉</h2>
+  <div style="font-size:65px;margin:15px">🎂💝🎊</div>
+  <p class="subtitle">29 December — A beautiful day because you were born. 💗</p>
+  <button class="primary" onclick="celebrate()">One More Surprise! 🎆</button>
+ </div>
+</section>
+
+<footer>
+Made with a little magic & lots of love 💗<br>
+29 December • Jannatul Jui
+</footer>
+
+</main>
+
+<script>
+
+/* QUESTIONS */
+
+const questions=[
+{
+q:"Jui, do you love me? 🥺❤️",
+cat:"Be honest, Jui... my little heart is waiting! 🥹",
+yes:"I KNEW ITTT! 😭💗 My heart just did a happy dance!",
+no:"Excuse me?! My cat heart is officially broken! 😿"
+},
+{
+q:"Will you marry me someday? 💍🙈",
+cat:"I even picked out a tiny wedding bow! 🎀",
+yes:"MEOWWW! I am already planning the wedding! 😭💍",
+no:"WHAT?! I need to sit down and rethink my life! 😾"
+},
+{
+q:"Will you stay with me forever? 🫶",
+cat:"Forever means through silly days and difficult days too! 🥺",
+yes:"Pinky promise? 🥹 Here's an invisible forever hug! 🫂",
+no:"My whiskers are shaking... please reconsider! 😿"
+},
+{
+q:"Who is more cute? You or me? 😼",
+cat:"Careful! This is a very important scientific question.",
+yes:"Correct! But my cuteness is still under investigation! 😂",
+no:"Wrong answer! I am calling the cuteness police! 🚔"
+},
+{
+q:"If I steal one bite of your food, will you forgive me? 🍕",
+cat:"Just ONE bite... maybe three. 😇",
+yes:"YAYYY! Now where is my pizza? 🍕😂",
+no:"No food? NO FRIENDSHIP! I am dramatically leaving! 😾"
+},
+{
+q:"If I become a cat, will you still love me? 🐈",
+cat:"I might need a tiny bed and 17 snacks.",
+yes:"MEOWWW! We can be the cutest cat couple! 🐱💕",
+no:"I will become the most dramatic cat in history! 😿"
+},
+{
+q:"Will you give me unlimited hugs? 🫂",
+cat:"Warning: I am extremely hug-dependent.",
+yes:"HUG ATTACKKK! 🫂💗",
+no:"Fine... I will hug my pillow instead! 😭"
+},
+{
+q:"Will you let me annoy you for the rest of your life? 😂",
+cat:"I am asking for a lifetime permission slip!",
+yes:"Lifetime membership approved! 🤣💗",
+no:"Too late! Your application is already processing! 😹"
+},
+{
+q:"One last question... will you keep smiling? 🌷",
+cat:"Your smile is worth more than a million stars!",
+yes:"That's my Jui! Never stop shining! ✨💖",
+no:"I will send 1000 kittens to make you smile! 🐱"
+}
+];
+
+let current=0;
+let yesScale=1;
+let noCount=0;
+
+const cat=document.getElementById("cat");
+const yesBtn=document.getElementById("yesBtn");
+const noBtn=document.getElementById("noBtn");
+
+function start(){
+ document.getElementById("welcome").classList.add("hidden");
+ document.getElementById("game").classList.remove("hidden");
+ loadQuestion();
+}
+
+function loadQuestion(){
+ const q=questions[current];
+ document.getElementById("question").innerText=q.q;
+ document.getElementById("speech").innerText=q.cat;
+ document.getElementById("qNumber").innerText=
+ "QUESTION "+(current+1)+" OF "+questions.length;
+
+ document.getElementById("bar").style.width=
+ (current/questions.length*100)+"%";
+
+ document.getElementById("result").classList.add("hidden");
+ document.getElementById("nextBtn").classList.add("hidden");
+ document.getElementById("answers").classList.remove("hidden");
+
+ yesScale=1;
+ noCount=0;
+ yesBtn.style.transform="scale(1)";
+ yesBtn.disabled=false;
+ yesBtn.style.opacity="1";
+ noBtn.style.display="inline-block";
+ noBtn.style.transform="none";
+}
+
+function answerYes(){
+ const q=questions[current];
+ showResult(q.yes);
+ cat.innerText="😻";
+ cat.className="cat";
+ document.getElementById("speech").innerText=
+ "YAAAAAY! You made my little cat heart happy! 💗";
+ confetti(35);
+}
+
+function answerNo(){
+ noCount++;
+ cat.innerText="😾";
+ cat.className="cat cat-angry";
+
+ document.getElementById("speech").innerText=
+ noCount===1
+ ?"MEOW?! Did you just press NO?! 😾"
+ :"HEY! STOP! My patience is running out! 😿";
+
+ yesScale=Math.min(yesScale+0.35,2.7);
+ yesBtn.style.transform=`scale(${yesScale})`;
+
+ const x=Math.random()*140-70;
+ const y=Math.random()*70-35;
+ noBtn.style.transform=`translate(${x}px,${y}px) rotate(${Math.random()*30-15}deg)`;
+
+ if(noCount>=3){
+  noBtn.style.opacity=".55";
+  document.getElementById("speech").innerText=
+  "No button is scared now! JUST SAY YES! 😂💗";
+ }
+ if(noCount>=5){
+  noBtn.style.display="none";
+  document.getElementById("speech").innerText=
+  "NO BUTTON HAS LEFT THE CHAT! 😹💕";
+ }
+}
+
+function showResult(message){
+ document.getElementById("answers").classList.add("hidden");
+ const result=document.getElementById("result");
+ result.innerText=message;
+ result.classList.remove("hidden");
+ document.getElementById("nextBtn").classList.remove("hidden");
+}
+
+function nextQuestion(){
+ current++;
+ if(current>=questions.length){
+  document.getElementById("game").classList.add("hidden");
+  document.getElementById("ourDream").classList.remove("hidden");
+  confetti(120);
+  window.scrollTo({top:0,behavior:"smooth"});
+  return;
+ }
+ loadQuestion();
+}
+
+function showLetter(){
+ document.getElementById("ourDream").classList.add("hidden");
+ document.getElementById("letterSection").classList.remove("hidden");
+ window.scrollTo({top:0,behavior:"smooth"});
+ confetti(70);
+}
+
+function openLetter(){
+ document.getElementById("letter").classList.remove("hidden");
+ confetti(45);
+}
+
+function celebrate(){
+ confetti(150);
+ document.querySelector("footer").innerText=
+ "OME ❤️ JUI • A LITTLE DREAM CALLED AYAN & ALYAA 💗";
+}
+
+/* CONFETTI */
+
+function confetti(amount){
+ for(let i=0;i<amount;i++){
+  const c=document.createElement("div");
+  c.innerText=["💗","💕","✨","🌸","🎉","💖"][Math.floor(Math.random()*6)];
+  c.style.position="fixed";
+  c.style.left=Math.random()*100+"vw";
+  c.style.top="-30px";
+  c.style.zIndex="100";
+  c.style.pointerEvents="none";
+  c.style.fontSize=(15+Math.random()*18)+"px";
+  document.body.appendChild(c);
+
+  c.animate([
+   {transform:"translateY(0) rotate(0)",opacity:1},
+   {transform:`translate(${Math.random()*200-100}px,${innerHeight+100}px) rotate(700deg)`,opacity:0}
+  ],{duration:2000+Math.random()*2000,easing:"ease-out"});
+
+  setTimeout(()=>c.remove(),4500);
+ }
+}
+
+/* FLOATING HEARTS */
+
+setInterval(()=>{
+ const h=document.createElement("div");
+ h.className="float";
+ h.innerText=["💗","💕","✨","🦋","🌸","💖"][Math.floor(Math.random()*6)];
+ h.style.left=Math.random()*100+"vw";
+ h.style.fontSize=(15+Math.random()*23)+"px";
+ h.style.animationDuration=(5+Math.random()*7)+"s";
+ document.getElementById("particles").appendChild(h);
+ setTimeout(()=>h.remove(),12000);
+},350);
+
+/* STARS */
+
+for(let i=0;i<22;i++){
+ const s=document.createElement("div");
+ s.className="star";
+ s.innerText="✦";
+ s.style.left=Math.random()*100+"vw";
+ s.style.top=Math.random()*100+"vh";
+ s.style.animationDelay=Math.random()*3+"s";
+ document.body.appendChild(s);
+}
+
+/* BACKGROUND MUSIC */
+
+let audioCtx=null;
+let musicTimer=null;
+let playing=false;
+let noteIndex=0;
+
+const melody=[
+ [523.25,659.25],[587.33,698.46],
+ [659.25,783.99],[587.33,698.46],
+ [523.25,659.25],[440,587.33],
+ [493.88,659.25],[523.25,783.99]
+];
+
+function playNote(){
+ if(!playing)return;
+ const notes=melody[noteIndex%melody.length];
+
+ notes.forEach((freq,i)=>{
+  const osc=audioCtx.createOscillator();
+  const gain=audioCtx.createGain();
+  osc.type="sine";
+  osc.frequency.value=freq;
+  gain.gain.setValueAtTime(.0001,audioCtx.currentTime);
+  gain.gain.exponentialRampToValueAtTime(i===0?.045:.018,audioCtx.currentTime+.08);
+  gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+.8);
+  osc.connect(gain);
+  gain.connect(audioCtx.destination);
+  osc.start();
+  osc.stop(audioCtx.currentTime+.85);
+ });
+ noteIndex++;
+}
+
+async function toggleMusic(){
+ const btn=document.getElementById("musicBtn");
+ if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();
+ if(audioCtx.state==="suspended")await audioCtx.resume();
+
+ playing=!playing;
+ if(playing){
+  playNote();
+  musicTimer=setInterval(playNote,850);
+  btn.innerText="🎵 Music ON";
+  btn.classList.add("playing");
+ }else{
+  clearInterval(musicTimer);
+  btn.innerText="🎵 Music OFF";
+  btn.classList.remove("playing");
+ }
+}
+
+</script>
+</body>
+</html>
